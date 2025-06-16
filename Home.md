@@ -1,4 +1,4 @@
-Welcome to the snake-game wiki! # Snake(X) – Python Pygame Snake Game
+Welcome to the snake-game wiki! 
 
 ## **Overview**
 **Snake(X)** is a  classic Snake game, built with Python and Pygame. It features smooth graphics, customizable themes, sound and music, a leaderboard, and multiple game modes. I designed this project both for fun and as a learning project.
